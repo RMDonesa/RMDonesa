@@ -1,7 +1,8 @@
-# Hi, I'm Rey 👋
+# Rey Maurice Donesa
 
-**Licensed Electronics Engineer (ECE, Philippines)** building network, IoT, solar and automation systems from General Santos City.
-I design the hardware, wire it, and write the software that runs it.
+**Systems, Network (MikroTik), IoT & Solar Automation Specialist in General Santos City, Philippines.** Licensed Electronics Engineer (ECE). Website: [rmdonesa.com](https://rmdonesa.com)
+
+I design the hardware, wire it, and write the software that runs it, for homes, boarding houses, cafes and small businesses in GenSan and Region XII (SOCCSKSARGEN).
 
 🌐 [rmdonesa.com](https://rmdonesa.com) · 🔧 [Automation portfolio](https://rmdonesa.com/automation/) · 🖨️ [RM 3D Printing](https://rmdonesa.com/3d-printing/) · 💬 [RM Digital GSC](https://www.facebook.com/RMDigitalGSC/)
 
@@ -21,6 +22,7 @@ I design the hardware, wire it, and write the software that runs it.
 | Project | What it is |
 |---|---|
 | [**rm-opi-control-panel**](https://github.com/RMDonesa/rm-opi-control-panel) | Orange Pi home automation dashboard: solar/BMS telemetry, GPIO relays, MikroTik hotspot, smoke and earthquake alerts, Jellyfin/Immich, Spotify |
+| [**rm-wifi-portal**](https://github.com/RMDonesa/rm-wifi-portal) | Modern MikroTik captive portal for JuanFi PisoWiFi coin vendos |
 | [**automation-studio**](https://github.com/RMDonesa/automation-studio) | 10 worked n8n / GHL automation solutions (receipt OCR approval, lead triage, RAG support bot, Zapier cost monitor and more), each with test harnesses |
 | [**rmdonesa-website**](https://github.com/RMDonesa/rmdonesa-website) | My studio site, self-hosted on an Unraid NAS behind Cloudflare Tunnel |
 
@@ -35,3 +37,5 @@ A UGREEN NAS on Unraid plus two Orange Pi Zero 3 boards running Immich, Jellyfin
 ---
 
 📫 Projects and quotes: [Messenger](https://www.facebook.com/messages/t/1223528970839245) · [rmdonesa.com](https://rmdonesa.com)
+
+<sub>Maintained by Rey Maurice Donesa: Systems, Network, IoT & Solar Automation in General Santos City, Philippines (https://rmdonesa.com).</sub>
